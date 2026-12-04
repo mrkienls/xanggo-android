@@ -1,10 +1,10 @@
 {
-  "updated_at": "04/12/2026 07:43",
-  "updated_epoch": 1796345031,
+  "updated_at": "04/12/2026 13:49",
+  "updated_epoch": 1796366975,
   "is_stale": false,
   "usd_to_vnd_rate": 26230.546575,
   "total_countries": 171,
-  "vn_rank": 17,
+  "vn_rank": 16,
   "countries": [
     {
       "code": "LIB",
@@ -187,6 +187,18 @@
       "note": ""
     },
     {
+      "code": "VIE",
+      "name": "Việt Nam",
+      "flag": "🇻🇳",
+      "region": "ASEAN",
+      "price_usd": 0.71,
+      "price_vnd": 18580,
+      "daily_income_usd": 12.8,
+      "affordability_percent": 5.55,
+      "is_current": true,
+      "note": "Kỳ điều hành hôm nay"
+    },
+    {
       "code": "KAZ",
       "name": "Kazakhstan",
       "flag": "🇰🇿",
@@ -197,18 +209,6 @@
       "affordability_percent": 2.38,
       "is_current": false,
       "note": ""
-    },
-    {
-      "code": "VIE",
-      "name": "Việt Nam",
-      "flag": "🇻🇳",
-      "region": "ASEAN",
-      "price_usd": 0.73,
-      "price_vnd": 19050,
-      "daily_income_usd": 12.8,
-      "affordability_percent": 5.7,
-      "is_current": true,
-      "note": "Kỳ điều hành hôm nay"
     },
     {
       "code": "NIG",
