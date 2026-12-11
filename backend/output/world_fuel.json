@@ -1,6 +1,6 @@
 {
-  "updated_at": "11/12/2026 08:25",
-  "updated_epoch": 1796952350,
+  "updated_at": "11/12/2026 21:36",
+  "updated_epoch": 1796999785,
   "is_stale": false,
   "usd_to_vnd_rate": 26044.032629,
   "total_countries": 171,
@@ -203,10 +203,10 @@
       "name": "Việt Nam",
       "flag": "🇻🇳",
       "region": "ASEAN",
-      "price_usd": 0.71,
-      "price_vnd": 18580,
+      "price_usd": 0.72,
+      "price_vnd": 18730,
       "daily_income_usd": 12.8,
-      "affordability_percent": 5.55,
+      "affordability_percent": 5.62,
       "is_current": true,
       "note": "Kỳ điều hành hôm nay"
     },

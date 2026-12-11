@@ -1,15 +1,15 @@
 {
-  "updated_at": "11/12/2026 08:25",
-  "updated_epoch": 1796952349,
+  "updated_at": "11/12/2026 21:36",
+  "updated_epoch": 1796999784,
   "announcement_title": "Bảng giá xăng dầu ngày 11/12/2026",
   "source": "Kỳ điều hành Liên Bộ Công Thương - Tài chính (Petrolimex)",
   "items": [
     {
       "id": "ron_95_iii",
       "name": "Xăng RON 95-III",
-      "zone_1": 18580,
-      "zone_2": 18950,
-      "delta": -470,
+      "zone_1": 18730,
+      "zone_2": 19100,
+      "delta": 150,
       "unit": "VND/lít",
       "badge_color": "#F97316",
       "is_featured": true
@@ -17,9 +17,9 @@
     {
       "id": "e5_ron_92_ii",
       "name": "Xăng E5 RON 92-II",
-      "zone_1": 17840,
-      "zone_2": 18200,
-      "delta": -550,
+      "zone_1": 17920,
+      "zone_2": 18280,
+      "delta": 80,
       "unit": "VND/lít",
       "badge_color": "#16A34A",
       "is_featured": false
@@ -27,9 +27,9 @@
     {
       "id": "do_005s_ii",
       "name": "Dầu DO 0.05S-II",
-      "zone_1": 24780,
-      "zone_2": 25280,
-      "delta": -180,
+      "zone_1": 23800,
+      "zone_2": 24280,
+      "delta": -980,
       "unit": "VND/lít",
       "badge_color": "#475569",
       "is_featured": false
@@ -37,9 +37,9 @@
     {
       "id": "do_0001s_v",
       "name": "Dầu DO 0.001S-V",
-      "zone_1": 26880,
-      "zone_2": 27420,
-      "delta": -180,
+      "zone_1": 25900,
+      "zone_2": 26420,
+      "delta": -980,
       "unit": "VND/lít",
       "badge_color": "#475569",
       "is_featured": false
@@ -133,6 +133,14 @@
       "e5_price": 17840,
       "diesel_price": 24780,
       "delta_ron95": -470
+    },
+    {
+      "date": "11/12",
+      "full_date": "11/12/2026",
+      "ron95_price": 18730,
+      "e5_price": 17920,
+      "diesel_price": 23800,
+      "delta_ron95": 150
     }
   ]
 }
