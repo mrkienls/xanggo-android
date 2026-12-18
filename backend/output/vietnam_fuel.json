@@ -1,15 +1,15 @@
 {
-  "updated_at": "17/12/2026 21:59",
-  "updated_epoch": 1797519591,
-  "announcement_title": "Bảng giá xăng dầu ngày 17/12/2026",
+  "updated_at": "18/12/2026 11:52",
+  "updated_epoch": 1797569542,
+  "announcement_title": "Bảng giá xăng dầu ngày 18/12/2026",
   "source": "Kỳ điều hành Liên Bộ Công Thương - Tài chính (Petrolimex)",
   "items": [
     {
       "id": "ron_95_iii",
       "name": "Xăng RON 95-III",
-      "zone_1": 18730,
-      "zone_2": 19100,
-      "delta": 150,
+      "zone_1": 18040,
+      "zone_2": 18400,
+      "delta": -690,
       "unit": "VND/lít",
       "badge_color": "#F97316",
       "is_featured": true
@@ -17,9 +17,9 @@
     {
       "id": "e5_ron_92_ii",
       "name": "Xăng E5 RON 92-II",
-      "zone_1": 17920,
-      "zone_2": 18280,
-      "delta": 80,
+      "zone_1": 17340,
+      "zone_2": 17690,
+      "delta": -580,
       "unit": "VND/lít",
       "badge_color": "#16A34A",
       "is_featured": false
@@ -27,9 +27,9 @@
     {
       "id": "do_005s_ii",
       "name": "Dầu DO 0.05S-II",
-      "zone_1": 23800,
-      "zone_2": 24280,
-      "delta": -980,
+      "zone_1": 22180,
+      "zone_2": 22620,
+      "delta": -1620,
       "unit": "VND/lít",
       "badge_color": "#475569",
       "is_featured": false
@@ -37,23 +37,15 @@
     {
       "id": "do_0001s_v",
       "name": "Dầu DO 0.001S-V",
-      "zone_1": 25900,
-      "zone_2": 26420,
-      "delta": -980,
+      "zone_1": 24280,
+      "zone_2": 24770,
+      "delta": -1620,
       "unit": "VND/lít",
       "badge_color": "#475569",
       "is_featured": false
     }
   ],
   "history": [
-    {
-      "date": "05/09",
-      "full_date": "05/09/2026",
-      "ron95_price": 26660,
-      "e5_price": 26080,
-      "diesel_price": 30020,
-      "delta_ron95": -340
-    },
     {
       "date": "12/09",
       "full_date": "12/09/2026",
@@ -141,6 +133,14 @@
       "e5_price": 17920,
       "diesel_price": 23800,
       "delta_ron95": 150
+    },
+    {
+      "date": "18/12",
+      "full_date": "18/12/2026",
+      "ron95_price": 18040,
+      "e5_price": 17340,
+      "diesel_price": 22180,
+      "delta_ron95": -690
     }
   ]
 }
